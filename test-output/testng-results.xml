@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-14T21:34:19 IST" name="Suite" finished-at="2025-11-14T21:34:43 IST" duration-ms="24327">
+    <groups>
+      <group name="regression">
+        <method signature="AccountPageRegistration.creatingaccount()[pri:1, instance:testCases.AccountPageRegistration@3c9754d8]" name="creatingaccount" class="testCases.AccountPageRegistration"/>
+      </group> <!-- regression -->
+      <group name="master">
+        <method signature="AccountPageRegistration.creatingaccount()[pri:1, instance:testCases.AccountPageRegistration@3c9754d8]" name="creatingaccount" class="testCases.AccountPageRegistration"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2025-11-14T21:34:19 IST" name="Test" finished-at="2025-11-14T21:34:43 IST" duration-ms="24327">
+      <class name="testCases.AccountPageRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.AccountPageRegistration@3c9754d8]" started-at="2025-11-14T21:34:19 IST" name="setup" finished-at="2025-11-14T21:34:24 IST" duration-ms="4667" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="creatingaccount()[pri:1, instance:testCases.AccountPageRegistration@3c9754d8]" started-at="2025-11-14T21:34:24 IST" name="creatingaccount" finished-at="2025-11-14T21:34:42 IST" duration-ms="18528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- creatingaccount -->
+        <test-method is-config="true" signature="close()[pri:0, instance:testCases.AccountPageRegistration@3c9754d8]" started-at="2025-11-14T21:34:42 IST" name="close" finished-at="2025-11-14T21:34:43 IST" duration-ms="1059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- testCases.AccountPageRegistration -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
